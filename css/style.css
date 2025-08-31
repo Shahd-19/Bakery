@@ -1,0 +1,288 @@
+* {
+
+    padding: 0;
+    margin: 0;
+
+}
+
+/* start header home section */
+
+/* start navbar home section */
+
+.navbar-toggler {
+
+    background-color: #fff;
+
+}
+
+@media only screen and (max-width:991px) {
+
+    .navbar-collapse {
+
+        position: fixed;
+        background-color: #8e7754;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 999;
+
+    }
+
+    .navbar-collapse a {
+
+        color: #333 !important;
+    }
+
+}
+
+.navbar img {
+
+    width: 170px;
+
+}
+
+.navbar-nav a {
+
+    font-family: "Alegreya";
+    color: #fff;
+    font-size: 19px;
+    margin: 5px;
+
+}
+
+/* end navbar home section */
+
+
+.header-home {
+
+    background-image: url(../img/drew-coffman-1872.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 770px;
+
+}
+
+.header-content {
+
+    color: #fff;
+    margin-top: 180px;
+
+}
+
+.header-content p {
+
+    font-size: 20px;
+
+}
+
+.header-content h1 {
+
+    font-family: "Alegreya";
+    font-size: 70px;
+}
+
+.header-content h5 {
+
+    font-size: 21px;
+    line-height: 2;
+
+}
+
+.header-buttons button {
+
+    text-transform: none;
+    padding: 17px 27px;
+    margin: 5px;
+    font-weight: 600;
+    font-size: 16px;
+
+}
+
+.header-buttons button:nth-of-type(1) {
+
+    background-color: #8e7754;
+    color: #fff;
+}
+
+.header-buttons button:nth-of-type(1):hover {
+
+    background-color: #fff;
+    color: #000;
+
+}
+
+.header-buttons button:nth-of-type(2) {
+
+    padding: 15px 25px;
+
+}
+
+.header-buttons button:nth-of-type(2):hover {
+
+    color: #000;
+
+}
+
+/* end header home section */
+
+/* start about home section */
+
+.about-home img {
+
+    width: 85%;
+
+}
+
+.about-content h3 {
+
+    font-family: "Alegreya";
+    font-size: 35px;
+
+}
+
+.about-content p {
+
+    font-family: "Alegreya";
+    font-size: 17px;
+
+}
+
+.about-content h6 {
+
+    font-family: "Alegreya";
+    font-size: 17px;
+
+}
+
+/* end about home section */
+
+
+/* start location home section */
+
+.location-home {
+
+    background-color: #f8f8f8;
+
+}
+
+.location-content h3 {
+
+    font-family: "Alegreya";
+
+}
+
+.location-content p {
+
+    font-family: "Alegreya";
+    font-size: 17px;
+
+}
+
+.location-img img {
+
+    width: 85%;
+
+}
+
+/* end location home section */
+
+
+/* start gallery home section */
+
+.gallery-home img {
+
+    width: 90%;
+
+}
+
+.gallery-home h5 {
+
+    text-align: center;
+    font-family: "Alegreya";
+    font-size: 25px;
+
+}
+
+.gallery-home p {
+
+    text-align: center;
+    font-family: "Alegreya";
+    font-size: 17px;
+
+}
+
+/* end gallery home section */
+
+
+/* start contact information section */
+
+.info-home {
+
+    background-color: #f8f8f8;
+
+}
+
+.info-home h3 {
+
+    font-family: "Alegreya";
+
+}
+
+.info-home p {
+
+    font-family: "Alegreya";
+    font-size: 17px;
+
+}
+
+.info-home h6 {
+
+    font-family: "Alegreya";
+    font-size: 17px;
+
+}
+
+/* end contact information section */
+
+
+/* start contact home section */
+
+.contact-home {
+
+    background-color: #403d38;
+
+}
+
+.contact-home h5 {
+
+    color: #fff;
+    font-family: "Alegreya";
+
+}
+
+.contact-home p {
+
+    color: #969696;
+    font-family: "Alegreya";
+
+}
+
+/* end contact home section */
+
+
+/* start footer home section */
+
+.footer-home {
+
+    background-color: #353330;;
+
+}
+
+.footer-home p {
+
+    color: #969696;
+    font-family: "Alegreya";
+
+}
+
+/* end footer home section */
